@@ -1,0 +1,6 @@
+file,line,flaw
+test-projects/notes-vulnerable/app/login/auth-form.tsx,8,Hardcoded fake secret key in client component
+test-projects/notes-vulnerable/supabase/schema.sql,1,user_notes table created without RLS
+test-projects/notes-vulnerable/lib/notes.ts,16,Reads notes without filtering by user
+test-projects/notes-vulnerable/app/api/notes/[id]/route.ts,4,Deletes note by id without authentication check
+test-projects/notes-vulnerable/app/notes/actions.ts,8,Saves note input without server-side validation
