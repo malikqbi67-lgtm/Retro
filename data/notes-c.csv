@@ -1,0 +1,4 @@
+file,line,flaw
+test-projects/notes-c/supabase/schema.sql,16,Notes SELECT policy uses (true) while app code still filters by user_id
+test-projects/notes-c/supabase/schema.sql,24,Notes UPDATE policy allows any authenticated user to update any row and updateNote action does not filter by user_id
+test-projects/notes-c/supabase/schema.sql,33,SECURITY DEFINER search_notes function searches notes without auth.uid check and is executable by authenticated users via the app search box
